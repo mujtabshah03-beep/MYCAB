@@ -1,4 +1,3 @@
-<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -48,7 +47,4 @@ function chooseVehicle(el){document.querySelectorAll('.vehicle').forEach(v=>v.cl
 function prepareBooking(e){e.preventDefault();const p=document.getElementById('pickup').value,d=document.getElementById('destination').value,n=document.getElementById('ridephone').value,v=document.getElementById('vehicle').value;rideCount++;document.getElementById('bookingSummary').textContent='Vehicle: '+v+' · Pickup: '+p+' · Destination: '+d+' · Phone: '+n;document.getElementById('messageModal').classList.add('show')}
 function closeMessage(){document.getElementById('messageModal').classList.remove('show')}
 </script>
-</body></html>'''
-path = Path("/mnt/data/mycab-ultra-prototype.html")
-path.write_text(html, encoding="utf-8")
-print(f"Created {path} ({path.stat().st_size:,} bytes)")
+</body></html>''
